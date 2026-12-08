@@ -28,7 +28,7 @@ GLOBS_PRETTIER := "\"**/*.{md,mdx,yaml,yml}\""
 # ---------------------------------------------------------------------------- #
 
 # Default recipe
-default:
+@default:
     just --list
 
 # Clean the generated files
@@ -149,5 +149,5 @@ alias rws := _run-with-status
 
 # Build and start the Next.js app
 [group("app")]
-start: build
+@start: build
     na next start
